@@ -1,0 +1,15 @@
+{
+    "name": "boda/afrikmoney-laravel-sdk",
+    "description": "This official Laravel Package for Laravel to Afrikmoney API.",
+    "autoload": {
+        "psr-4": {
+            "Boda\\AfrikmoneyLaravelSdk\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Nero Technologie"
+        }
+    ],
+    "require": {}
+}
